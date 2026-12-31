@@ -74,6 +74,11 @@ For a local development server, you can use the VS Code **Live Server** extensio
 - The graphing page evaluates entered mathematical expressions in JavaScript. Only enter expressions you understand and trust. This implementation is intended as a learning/demo project, not a hardened expression parser.
 - The calculator uses JavaScript numbers, so floating-point precision limitations apply.
 
-## License
+## Author
 
-No license file was included in the supplied project. Add a `LICENSE` file before distributing the project under a specific open-source license.
+**Prashant Kumar**
+
+-   LinkedIn: [Prashant
+    Kumar](https://www.linkedin.com/in/prashant-kumar-97873624a/)
+-   GitHub: [Devprk](https://github.com/Devprk)
+-   Live Link:[https://code-editor-95pb.onrender.com](https://calculator-z8o2.onrender.com)
