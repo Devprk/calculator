@@ -92,6 +92,7 @@ For a local development server, you can use the VS Code **Live Server** extensio
 
 **Prashant Kumar**
 
-- LinkedIn: Prashant Kumar
-- GitHub: Devprk
+-   LinkedIn: [Prashant
+    Kumar](https://www.linkedin.com/in/prashant-kumar-97873624a/)
+-   GitHub: [Devprk](https://github.com/Devprk)
 - Live Link:https://calculator-z8o2.onrender.com
